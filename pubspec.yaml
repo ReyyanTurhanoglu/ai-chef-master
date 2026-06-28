@@ -1,0 +1,28 @@
+name: ai_chef_mobile
+description: "AI Powered Recipe Recommender by Reyyan"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  # Fotoğraf çekmek için gerekli kütüphane
+  image_picker: ^1.0.7
+  # Backend (FastAPI) ile konuşmak için gerekli kütüphane
+  http: ^1.2.0
+  # Gemini'den gelen metinleri şık göstermek için
+  flutter_markdown: ^0.7.7+1
+  lottie: ^3.3.3
+  sqflite: ^2.3.0
+  path: ^1.8.3
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
