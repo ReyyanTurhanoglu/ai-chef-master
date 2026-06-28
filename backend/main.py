@@ -5,7 +5,7 @@ import io
 import uvicorn
 
 app = FastAPI()
-client = genai.Client(api_key="AIzaSyAig1lCG7psEUS1y_7jZ2jRQguuOWFUKL4")
+client = genai.Client(api_key="GEMINI_API_KEY")
 
 @app.post("/chef-analiz")
 async def chef_analiz(file: UploadFile = File(...), diet: str = Form("Normal"), allergy: str = Form(""), special_note: str = Form("")):
